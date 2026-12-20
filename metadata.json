@@ -1,0 +1,6 @@
+{
+  "name": "VisualBrain",
+  "description": "A calm, visual personal knowledge system with quick capture, bidirectional [[links]], interactive graph and canvas views, PARA folders, resurfacing, and insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
